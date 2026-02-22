@@ -45,4 +45,4 @@ La page permet de mettre en avant les campagnes passées, les statistiques de pe
   - `TopSubmissions`
 - **Filtrage** : seules les publications `validated` sont prises en compte.
 - **Tri** : les meilleures publications sont triées par vues décroissantes.
-- **Structure propre des dossiers** :
+- **Structure propre des dossiers** :# Geniepot_Challenge
